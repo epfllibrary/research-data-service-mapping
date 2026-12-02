@@ -420,6 +420,9 @@ html, body {
 .panel-footer-initiative {
   font-size: 13px; color: var(--c-muted); line-height: 1.4; margin-bottom: 4px;
 }
+.panel-footer-initiative a{
+  color: var(--brand-teal-mid); text-decoration: none; font-weight: 500;
+}
 .panel-footer-initiative strong { color: var(--c-text); font-weight: 600; }
 .panel-footer-contact { font-size: 10px; color: var(--c-subtle); }
 .panel-footer-contact a { color: var(--brand-teal-mid); text-decoration: none; font-weight: 500; }
