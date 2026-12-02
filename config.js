@@ -133,10 +133,10 @@ window.RDSN_CONFIG = {
   // You can use basic HTML like <strong>text</strong> for bold.
   // Write one entry per language — use the same language codes as ui.availableLangs.
   footer: {
-    fr: "Une initiative de la <strong>Research Data Management Team</strong> financée par Swiss Universities et EPFL Library",
-    en: "An initiative of the <strong>Research Data Management Team</strong> funded by Swiss Universities and EPFL Library",
-    de: "Eine Initiative des <strong>Research Data Management Teams</strong>, finanziert von Swiss Universities und der EPFL-Bibliothek",
-    it: "Un'iniziativa del <strong>Research Data Management Team</strong> finanziata da Swiss Universities e dalla Biblioteca EPFL",
+    fr: "Une initiative de la <strong>Research Data Management Team</strong> financée par Swiss Universities et EPFL Library<br>DOI: <a href=`https://doi.org/10.5281/zenodo.20611537`>10.5281/zenodo.20611537</a>",
+    en: "An initiative of the <strong>Research Data Management Team</strong> funded by Swiss Universities and EPFL Library<br>DOI: <a href=`https://doi.org/10.5281/zenodo.20611537`>10.5281/zenodo.20611537</a>",
+    de: "Eine Initiative des <strong>Research Data Management Teams</strong>, finanziert von Swiss Universities und der EPFL-Bibliothek<br>DOI: <a href=`https://doi.org/10.5281/zenodo.20611537`>10.5281/zenodo.20611537</a>",
+    it: "Un'iniziativa del <strong>Research Data Management Team</strong> finanziata da Swiss Universities e dalla Biblioteca EPFL<br>DOI: <a href=`https://doi.org/10.5281/zenodo.20611537`>10.5281/zenodo.20611537</a>",
   },
 
 };
