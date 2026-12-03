@@ -526,7 +526,7 @@
       "cycle.plan": "Pianificazione & Progettazione",
       "cycle.col": "Raccolta dati",
       "cycle.process": "Elaborazione & Analisi",
-      "cycle.store": "Utilizzo & Archiviazione",
+      "cycle.store": "Utilizzo e Conservazione",
       "cycle.pub": "Pubblicazione & Condivisione",
       "cycle.arch": "Archiviazione",
       "cycle.disc": "Scopri & Riutilizza",
