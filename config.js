@@ -133,10 +133,10 @@ window.RDSN_CONFIG = {
   // You can use basic HTML like <strong>text</strong> for bold.
   // Write one entry per language — use the same language codes as ui.availableLangs.
   footer: {
-    fr: "Une initiative de la <strong>Research Data Management Team</strong> financée par Swiss Universities et EPFL Library<br>DOI: <a href=\"https://doi.org/10.5281/zenodo.20611537\">10.5281/zenodo.20611537</a>",
-    en: "An initiative of the <strong>Research Data Management Team</strong> funded by Swiss Universities and EPFL Library<br>DOI: <a href=\"https://doi.org/10.5281/zenodo.20611537\">10.5281/zenodo.20611537</a>",
-    de: "Eine Initiative des <strong>Research Data Management Teams</strong>, finanziert von Swiss Universities und der EPFL-Bibliothek<br>DOI: <a href=\"https://doi.org/10.5281/zenodo.20611537\">10.5281/zenodo.20611537</a>",
-    it: "Un'iniziativa del <strong>Research Data Management Team</strong> finanziata da Swiss Universities e dalla Biblioteca EPFL<br>DOI: <a href=\"https://doi.org/10.5281/zenodo.20611537\">10.5281/zenodo.20611537</a>",
+    fr: "Une initiative de la <a href=\"https://go.epfl.ch/rdm\" target=\"_blank\"><strong>Research Data Management Team</strong></a> financée par SwissUniversities et EPFL Library<br>DOI: <a href=\"https://doi.org/10.5281/zenodo.20611537\" target=\"_blank\">10.5281/zenodo.20611537</a>",
+    en: "An initiative of the <a href=\"https://go.epfl.ch/rdm\" target=\"_blank\"><strong>Research Data Management Team</strong></a> funded by SwissUniversities and EPFL Library<br>DOI: <a href=\"https://doi.org/10.5281/zenodo.20611537\" target=\"_blank\">10.5281/zenodo.20611537</a>",
+    de: "Eine Initiative des <a href=\"https://go.epfl.ch/rdm\" target=\"_blank\"><strong>Research Data Management Team</strong></a>, finanziert von SwissUniversities und der EPFL-Bibliothek<br>DOI: <a href=\"https://doi.org/10.5281/zenodo.20611537\" target=\"_blank\">10.5281/zenodo.20611537</a>",
+    it: "Un'iniziativa del <a href=\"https://go.epfl.ch/rdm\" target=\"_blank\"><strong>Research Data Management Team</strong></a> finanziata da SwissUniversities e dalla Biblioteca EPFL<br>DOI: <a href=\"https://doi.org/10.5281/zenodo.20611537\" target=\"_blank\">10.5281/zenodo.20611537</a>",
   },
 
 };
